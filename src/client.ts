@@ -83,7 +83,7 @@ export class DeepSeekClient {
           headers: {
             Authorization: `Bearer ${this.apiKey}`,
             "Content-Type": "application/json",
-            "User-Agent": "deepseek-web-search-mcp/0.1.0",
+            "User-Agent": "deepseek-app-mcp/0.1.0",
           },
           body: payload,
           signal: AbortSignal.timeout(timeoutMs),

@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 
 import { registerTools } from "./tools.js";
 
-const SERVER_NAME = "deepseek-web-search";
+const SERVER_NAME = "deepseek-app-mcp";
 const SERVER_VERSION = "0.1.0";
 
 async function main(): Promise<void> {

@@ -28,7 +28,7 @@ describe.skipIf(!integrationRequested || !apiKey)(
       });
 
       client = new Client({
-        name: "deepseek-web-search-integration",
+        name: "deepseek-app-mcp-integration",
         version: "0.0.0",
       });
       await client.connect(transport);

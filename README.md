@@ -1,4 +1,4 @@
-# deepseek-web-search-mcp
+# deepseek-app-mcp
 
 把 [DeepSeek](https://api-docs.deepseek.com/zh-cn/guides/search) 的 Web Search 和 Fetch 接口暴露给 AI 客户端的本地 stdio MCP server。原样返回 DeepSeek 的 JSON，不过滤、不重排、不截断。
 
@@ -16,8 +16,8 @@ npm run build
 server 只从环境变量读 Key，不读 `.env`。Key 已在 shell 中 export 时，一条命令完成注册：
 
 ```bash
-claude mcp add-json --scope user deepseek-web-search \
-  '{"type":"stdio","command":"/home/redrocker/.nvm/versions/node/v22.23.2/bin/node","args":["/home/redrocker/File/deepseek-web-search-mcp/dist/index.js"],"env":{"DEEPSEEK_API_KEY":"${DEEPSEEK_API_KEY}"},"timeout":180000}'
+claude mcp add-json --scope user deepseek-app-mcp \
+  '{"type":"stdio","command":"/home/redrocker/.nvm/versions/node/v22.23.2/bin/node","args":["/home/redrocker/File/deepseek-app-mcp/dist/index.js"],"env":{"DEEPSEEK_API_KEY":"${DEEPSEEK_API_KEY}"},"timeout":180000}'
 ```
 
 也可以把 `${DEEPSEEK_API_KEY}` 换成实际 Key。
@@ -31,10 +31,10 @@ claude mcp add-json --scope user deepseek-web-search \
 ```json
 {
   "mcpServers": {
-    "deepseek-web-search": {
+    "deepseek-app-mcp": {
       "type": "stdio",
       "command": "/home/redrocker/.nvm/versions/node/v22.23.2/bin/node",
-      "args": ["/home/redrocker/File/deepseek-web-search-mcp/dist/index.js"],
+      "args": ["/home/redrocker/File/deepseek-app-mcp/dist/index.js"],
       "env": { "DEEPSEEK_API_KEY": "sk-..." },
       "timeout": 180000
     }
@@ -42,7 +42,7 @@ claude mcp add-json --scope user deepseek-web-search \
 }
 ```
 
-工具名：`mcp__deepseek-web-search__search`、`mcp__deepseek-web-search__fetch`。改了 `src/` 要重新 `npm run build` 并重启会话。
+工具名：`mcp__deepseek-app-mcp__search`、`mcp__deepseek-app-mcp__fetch`。改了 `src/` 要重新 `npm run build` 并重启会话。
 
 ## 工具
 

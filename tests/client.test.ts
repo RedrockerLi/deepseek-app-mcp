@@ -107,7 +107,7 @@ describe("DeepSeekClient", () => {
     const headers = new Headers(init?.headers);
     expect(headers.get("authorization")).toBe("Bearer test-key");
     expect(headers.get("content-type")).toBe("application/json");
-    expect(headers.get("user-agent")).toBe("deepseek-web-search-mcp/0.1.0");
+    expect(headers.get("user-agent")).toBe("deepseek-app-mcp/0.1.0");
     expect(JSON.parse(String(init?.body))).toEqual({ query: "x", count: 3 });
     expect(calls[0]?.input).toBe(
       "https://api.deepseek.com/v1/tools/search",

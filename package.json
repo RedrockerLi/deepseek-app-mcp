@@ -1,5 +1,5 @@
 {
-  "name": "deepseek-web-search-mcp",
+  "name": "deepseek-app-mcp",
   "version": "0.1.0",
   "private": true,
   "description": "MCP server exposing DeepSeek Web Search and Fetch APIs over stdio",
@@ -7,7 +7,7 @@
   "license": "MIT",
   "type": "module",
   "bin": {
-    "deepseek-web-search-mcp": "./dist/index.js"
+    "deepseek-app-mcp": "./dist/index.js"
   },
   "files": [
     "dist"
