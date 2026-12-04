@@ -1,8 +1,8 @@
 {
   "name": "deepseek-app-mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "MCP server exposing DeepSeek Web Search and Fetch APIs over stdio",
+  "description": "MCP server exposing DeepSeek Web Search, Fetch and OCR APIs over stdio",
   "author": "RedrockerLi",
   "license": "MIT",
   "type": "module",
